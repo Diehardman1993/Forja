@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "versionCode": 2,
+  "version": "1.1.0",
+  "versionCode": 3,
   "apk": "https://github.com/Diehardman1993/Forja/releases/latest/download/Forja.apk",
-  "notes": "Baixar a arte da sessão agora grava a imagem em Downloads/Forja."
+  "notes": "O tempo continua na tela bloqueada. Na musculação, o descanso toma esse lugar e toca ao terminar."
 }
