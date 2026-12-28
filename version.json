@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "versionCode": 1,
+  "version": "1.0.1",
+  "versionCode": 2,
   "apk": "https://github.com/Diehardman1993/Forja/releases/latest/download/Forja.apk",
-  "notes": "Primeira versão no celular."
+  "notes": "Baixar a arte da sessão agora grava a imagem em Downloads/Forja."
 }
