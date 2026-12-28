@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "versionCode": 3,
+  "version": "1.1.1",
+  "versionCode": 4,
   "apk": "https://github.com/Diehardman1993/Forja/releases/latest/download/Forja.apk",
-  "notes": "O tempo continua na tela bloqueada. Na musculação, o descanso toma esse lugar e toca ao terminar."
+  "notes": "Correção: iniciar o treino não fecha mais o app."
 }
